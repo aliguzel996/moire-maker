@@ -1,0 +1,53 @@
+{
+  "name": "moire-maker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Web and Windows moire effect maker.",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "npm run build:web",
+    "build:web": "vite build --outDir \"web app\" --emptyOutDir",
+    "electron:dev": "set VITE_DEV_SERVER_URL=http://127.0.0.1:5173&& electron .",
+    "dist:win": "npm run build:web && electron-builder --win portable",
+    "dist:itch": "npm run build:web && electron-builder --config electron-builder.itch.json --win nsis"
+  },
+  "dependencies": {
+    "@fontsource/space-mono": "^5.0.18",
+    "gifenc": "^1.0.3",
+    "lucide-react": "^0.468.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "@types/react": "^18.2.48",
+    "@types/react-dom": "^18.2.18",
+    "@vitejs/plugin-react": "^4.2.1",
+    "electron": "^29.1.1",
+    "electron-builder": "^24.13.3",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.12"
+  },
+  "build": {
+    "appId": "com.codex.moiremaker",
+    "productName": "Moire Maker",
+    "artifactName": "moire-maker-portable-${version}.${ext}",
+    "directories": {
+      "output": "windows app"
+    },
+    "files": [
+      "electron/**/*",
+      "build/icons/**/*",
+      "web app/**/*",
+      "package.json"
+    ],
+    "asar": true,
+    "win": {
+      "icon": "build/icons/icon.ico",
+      "target": [
+        "portable"
+      ]
+    }
+  }
+}

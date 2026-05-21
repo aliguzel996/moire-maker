@@ -1,0 +1,30 @@
+{
+  "appId": "com.codex.moiremaker",
+  "productName": "Moire Maker",
+  "artifactName": "moire-maker-setup-${version}.${ext}",
+  "directories": {
+    "output": "itch build"
+  },
+  "files": [
+    "electron/**/*",
+    "build/icons/**/*",
+    "web app/**/*",
+    "package.json"
+  ],
+  "asar": true,
+  "win": {
+    "icon": "build/icons/icon.ico",
+    "target": [
+      "nsis"
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowElevation": true,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Moire Maker"
+  }
+}

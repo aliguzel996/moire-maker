@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+
+windows app/
+itch build/
+
+*.log
+vite-dev*.log
+verification-*.png
+
+*.tmp
+*.bak
