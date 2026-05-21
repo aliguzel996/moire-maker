@@ -1,14 +1,72 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Moire Maker is a browser and Windows tool for creating realistic moire screen, camera, chromatic aberration, lens distortion, GIF, video, and JPG effects from images or videos." />
+    <meta name="keywords" content="moire maker, moire effect, moire pattern generator, screen photo effect, camera screen filter, chromatic aberration, lens distortion, image effect, video effect, gif export" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="application-name" content="Moire Maker" />
+    <meta name="theme-color" content="#111111" />
+    <meta name="color-scheme" content="light" />
+    <link rel="canonical" href="https://moire-maker.app/" />
     <link rel="icon" type="image/svg+xml" href="/moire-maker.svg" />
     <link rel="alternate icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/favicon.png" />
-    <title>Moire Maker</title>
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Moire Maker" />
+    <meta property="og:title" content="Moire Maker - Moire Effect Generator" />
+    <meta property="og:description" content="Create moire screen-camera interference, chromatic aberration, lens distortion, and export JPG, GIF, or video from images and videos." />
+    <meta property="og:url" content="https://moire-maker.app/" />
+    <meta property="og:image" content="https://moire-maker.app/favicon.png" />
+    <meta property="og:image:alt" content="Moire Maker logo with black and white moire lines" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Moire Maker - Moire Effect Generator" />
+    <meta name="twitter:description" content="A web and Windows app for realistic moire effects, chromatic aberration, lens distortion, and image/video exports." />
+    <meta name="twitter:image" content="https://moire-maker.app/favicon.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Moire Maker",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web, Windows",
+        "url": "https://moire-maker.app/",
+        "downloadUrl": "https://github.com/aliguzel996/moire-maker",
+        "image": "https://moire-maker.app/favicon.png",
+        "description": "Moire Maker creates realistic moire screen-camera interference effects, chromatic aberration, lens distortion, and JPG, GIF, or video exports from uploaded images and videos.",
+        "featureList": [
+          "Moire camera and screen pattern controls",
+          "Image and video import",
+          "JPG, GIF, and video export",
+          "Chromatic aberration color and strength controls",
+          "Lens distortion, shadows, highlights, exposure, zoom, and pan controls"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Person",
+          "name": "Ali Guzel",
+          "url": "https://github.com/aliguzel996"
+        }
+      }
+    </script>
+    <title>Moire Maker - Moire Effect Generator</title>
   </head>
   <body>
+    <noscript>
+      <main>
+        <h1>Moire Maker</h1>
+        <p>
+          Moire Maker is a web and Windows app for creating realistic moire effects from images and videos,
+          including screen-camera interference, chromatic aberration, lens distortion, and JPG, GIF, or video export.
+        </p>
+      </main>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
