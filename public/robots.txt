@@ -16,4 +16,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://moire-maker.app/sitemap.xml
+Sitemap: https://ycswu.co/moire-maker/sitemap.xml

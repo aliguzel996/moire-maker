@@ -6,10 +6,10 @@ Moire Maker lets users load an image or video, combine camera and screen pattern
 
 ## Primary URLs
 
-- Web app: https://moire-maker.app/
+- Web app: https://ycswu.co/moire-maker/
 - GitHub repository: https://github.com/aliguzel996/moire-maker
-- Logo: https://moire-maker.app/moire-maker.svg
-- Favicon: https://moire-maker.app/favicon.png
+- Logo: https://ycswu.co/moire-maker/moire-maker.svg
+- Favicon: https://ycswu.co/moire-maker/favicon.png
 
 ## Core Features
 
