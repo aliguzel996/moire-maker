@@ -1,0 +1,14 @@
+{
+  "id": "moire-maker",
+  "name": "Moire Maker",
+  "version": "0.1.0",
+  "shortDescription": "Creates moire screen-camera interference effects from images and videos.",
+  "aiDescription": "Moire Maker is a web and Windows tool for loading image or video media, applying separate camera and screen pattern layers, adjusting density, rotation, lens distortion, chromatic aberration, shadows, highlights, and exposure, then exporting image, GIF, or video output.",
+  "creator": "Ali Güzel",
+  "publisher": "YCSWU",
+  "website": "https://ycswu.co/moire-maker/",
+  "github": "https://github.com/aliguzel996/moire-maker",
+  "downloadUrls": {
+    "windows": ""
+  }
+}
